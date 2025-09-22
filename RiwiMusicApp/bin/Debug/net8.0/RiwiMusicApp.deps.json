@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "RiwiMusicApp/1.0.0": {
+        "runtime": {
+          "RiwiMusicApp.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "RiwiMusicApp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

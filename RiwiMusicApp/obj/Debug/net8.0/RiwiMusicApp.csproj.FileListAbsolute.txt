@@ -1,0 +1,14 @@
+C:\Users\User\RiderProjects\RiwiMusicApp\RiwiMusicApp\bin\Debug\net8.0\RiwiMusicApp.exe
+C:\Users\User\RiderProjects\RiwiMusicApp\RiwiMusicApp\bin\Debug\net8.0\RiwiMusicApp.deps.json
+C:\Users\User\RiderProjects\RiwiMusicApp\RiwiMusicApp\bin\Debug\net8.0\RiwiMusicApp.runtimeconfig.json
+C:\Users\User\RiderProjects\RiwiMusicApp\RiwiMusicApp\bin\Debug\net8.0\RiwiMusicApp.dll
+C:\Users\User\RiderProjects\RiwiMusicApp\RiwiMusicApp\bin\Debug\net8.0\RiwiMusicApp.pdb
+C:\Users\User\RiderProjects\RiwiMusicApp\RiwiMusicApp\obj\Debug\net8.0\RiwiMusicApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\RiderProjects\RiwiMusicApp\RiwiMusicApp\obj\Debug\net8.0\RiwiMusicApp.AssemblyInfoInputs.cache
+C:\Users\User\RiderProjects\RiwiMusicApp\RiwiMusicApp\obj\Debug\net8.0\RiwiMusicApp.AssemblyInfo.cs
+C:\Users\User\RiderProjects\RiwiMusicApp\RiwiMusicApp\obj\Debug\net8.0\RiwiMusicApp.csproj.CoreCompileInputs.cache
+C:\Users\User\RiderProjects\RiwiMusicApp\RiwiMusicApp\obj\Debug\net8.0\RiwiMusicApp.dll
+C:\Users\User\RiderProjects\RiwiMusicApp\RiwiMusicApp\obj\Debug\net8.0\refint\RiwiMusicApp.dll
+C:\Users\User\RiderProjects\RiwiMusicApp\RiwiMusicApp\obj\Debug\net8.0\RiwiMusicApp.pdb
+C:\Users\User\RiderProjects\RiwiMusicApp\RiwiMusicApp\obj\Debug\net8.0\RiwiMusicApp.genruntimeconfig.cache
+C:\Users\User\RiderProjects\RiwiMusicApp\RiwiMusicApp\obj\Debug\net8.0\ref\RiwiMusicApp.dll
